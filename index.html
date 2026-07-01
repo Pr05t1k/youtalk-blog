@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTalk - Блог о психологии</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ШАПКА -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="index.html" class="header__logo">
+                <img src="images/logo.svg" alt="YouTalk" class="header__logo-img">
+            </a>
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li><a href="#" class="header__nav-link">О нас</a></li>
+                    <li><a href="#" class="header__nav-link">Тарифы</a></li>
+                    <li><a href="#" class="header__nav-link">Для бизнеса</a></li>
+                    <li><a href="#" class="header__nav-link">Психологам</a></li>
+                    <li><a href="#" class="header__nav-link header__nav-link--active">Блог</a></li>
+                    <li><a href="#" class="header__nav-link">Материалы</a></li>
+                </ul>
+            </nav>
+            <button class="header__button">Подобрать психолога</button>
+            <button class="header__burger" aria-label="Меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <main class="main">
+        <div class="container">
+            <!-- Хлебные крошки -->
+            <nav class="breadcrumbs">
+                <ul class="breadcrumbs__list">
+                    <li><a href="#" class="breadcrumbs__link">Главная</a></li>
+                    <li><span class="breadcrumbs__current">Блог</span></li>
+                </ul>
+            </nav>
+
+            <h1 class="main__title">Блог</h1>
+
+            <!-- Теги -->
+            <section class="tags">
+                <div class="tags__wrapper">
+                    <button class="tags__item tags__item--active">Все</button>
+                    <button class="tags__item">Самооценка</button>
+                    <button class="tags__item">Тревога</button>
+                    <button class="tags__item">Отношения</button>
+                    <button class="tags__item">Детство</button>
+                    <button class="tags__item">Стресс</button>
+                    <button class="tags__item">Выгорание</button>
+                </div>
+            </section>
+
+            <!-- Сетка статей -->
+            <section class="articles">
+                <div class="articles__grid">
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/article1.png" alt="Иллюстрация к статье о тревоге" class="article-card__image">
+                            <span class="article-card__tag">Тревога</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h2 class="article-card__title">
+                                <a href="article.html" class="article-card__link">
+                                    Как не утонуть в тревоге и управлять своими страхами
+                                </a>
+                            </h2>
+                            <p class="article-card__excerpt">
+                                Один из самых важных навыков, которые может дать работа с психотерапевтом...
+                            </p>
+                            <div class="article-card__meta">
+                                <span class="article-card__author">Лиза Файнтух</span>
+                                <time class="article-card__date">21.08.2021</time>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/article2.png" alt="Иллюстрация к статье о самооценке" class="article-card__image">
+                            <span class="article-card__tag">Самооценка</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h2 class="article-card__title">
+                                <a href="#" class="article-card__link">
+                                    Как полюбить себя и повысить самооценку
+                                </a>
+                            </h2>
+                            <p class="article-card__excerpt">
+                                Самооценка — это то, как мы себя воспринимаем и оцениваем...
+                            </p>
+                            <div class="article-card__meta">
+                                <span class="article-card__author">Анна Иванова</span>
+                                <time class="article-card__date">15.08.2021</time>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/article3.png" alt="Иллюстрация к статье о выгорании" class="article-card__image">
+                            <span class="article-card__tag">Выгорание</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h2 class="article-card__title">
+                                <a href="#" class="article-card__link">
+                                    Эмоциональное выгорание: причины и способы восстановления
+                                </a>
+                            </h2>
+                            <p class="article-card__excerpt">
+                                Выгорание — это состояние эмоционального, умственного и физического истощения...
+                            </p>
+                            <div class="article-card__meta">
+                                <span class="article-card__author">Петр Сидоров</span>
+                                <time class="article-card__date">10.08.2021</time>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/article4.png" alt="Иллюстрация к статье об отношениях" class="article-card__image">
+                            <span class="article-card__tag">Отношения</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h2 class="article-card__title">
+                                <a href="#" class="article-card__link">
+                                    Как построить здоровые отношения с партнером
+                                </a>
+                            </h2>
+                            <p class="article-card__excerpt">
+                                Здоровые отношения — это основа счастливой жизни каждого человека...
+                            </p>
+                            <div class="article-card__meta">
+                                <span class="article-card__author">Мария Смирнова</span>
+                                <time class="article-card__date">05.08.2021</time>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/article5.png" alt="Иллюстрация к статье о страхах" class="article-card__image">
+                            <span class="article-card__tag">Страхи</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h2 class="article-card__title">
+                                <a href="#" class="article-card__link">
+                                    Страх неизвестности: как перестать бояться будущего
+                                </a>
+                            </h2>
+                            <p class="article-card__excerpt">
+                                Страх перед будущим — один из самых распространенных страхов современного человека...
+                            </p>
+                            <div class="article-card__meta">
+                                <span class="article-card__author">Елена Козлова</span>
+                                <time class="article-card__date">28.07.2021</time>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article-card">
+                        <div class="article-card__image-wrapper">
+                            <img src="images/article6.png" alt="Иллюстрация к статье о детстве" class="article-card__image">
+                            <span class="article-card__tag">Детство</span>
+                        </div>
+                        <div class="article-card__content">
+                            <h2 class="article-card__title">
+                                <a href="#" class="article-card__link">
+                                    Детские травмы: как они влияют на взрослую жизнь
+                                </a>
+                            </h2>
+                            <p class="article-card__excerpt">
+                                Наши детские переживания формируют нас как личностей и влияют на всю дальнейшую жизнь...
+                            </p>
+                            <div class="article-card__meta">
+                                <span class="article-card__author">Ольга Петрова</span>
+                                <time class="article-card__date">20.07.2021</time>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="articles__more">
+                    <button class="button button--secondary">Ещё</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Верхняя часть футера -->
+            <div class="footer__top">
+                <!-- Левая колонка -->
+                <div class="footer__column footer__column--left">
+                    <h3 class="footer__title">Откликается проблема?</h3>
+                    <p class="footer__subtitle">
+                        Поможем подобрать специалиста по работе с подобным запросом
+                    </p>
+                    <button class="footer__button">Подобрать психолога</button>
+                </div>
+
+                <!-- Средняя колонка - Навигация -->
+                <div class="footer__column footer__column--nav">
+                    <div class="footer__nav-group">
+                        <h4 class="footer__nav-title">О нас</h4>
+                        <ul class="footer__nav-list">
+                            <li><a href="#" class="footer__nav-link">Тарифы</a></li>
+                            <li><a href="#" class="footer__nav-link">Для бизнеса</a></li>
+                            <li><a href="#" class="footer__nav-link">Психологам</a></li>
+                            <li><a href="#" class="footer__nav-link">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav-group">
+                        <h4 class="footer__nav-title">Блог</h4>
+                        <ul class="footer__nav-list">
+                            <li><a href="#" class="footer__nav-link">Вебинары</a></li>
+                            <li><a href="#" class="footer__nav-link">Подсказка</a></li>
+                            <li><a href="#" class="footer__nav-link">Сертификат</a></li>
+                            <li><a href="#" class="footer__nav-link">Контакты</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Правая колонка - Подписка -->
+                <div class="footer__column footer__column--right">
+                    <h4 class="footer__subscribe-title">
+                        Одно письмо в неделю со свежими новостями и акциями
+                    </h4>
+                    <form class="footer__subscribe-form">
+                        <input type="email" class="footer__subscribe-input" placeholder="Ваш e-mail" required>
+                        <button type="submit" class="footer__subscribe-button" aria-label="Подписаться">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                    <p class="footer__consent">
+                        Подписываясь, я соглашаюсь на обработку персональных данных в соответствии с ФЗ РФ № 152-ФЗ «О персональных данных», а также с Политикой конфиденциальности.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Нижняя часть футера -->
+            <div class="footer__bottom">
+                <div class="footer__bottom-inner">
+                    <p class="footer__copyright">©Youtalk, 2018 – 2022</p>
+                    <div class="footer__bottom-links">
+                        <a href="#" class="footer__bottom-link">Юридические документы</a>
+                        <a href="#" class="footer__bottom-link">Способы оплаты</a>
+                        <a href="#" class="footer__bottom-link">Участник</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu">
+        <div class="mobile-menu__nav">
+            <button class="mobile-menu__close">&times;</button>
+            <ul class="mobile-menu__list">
+                <li><a href="#" class="mobile-menu__link">О нас</a></li>
+                <li><a href="#" class="mobile-menu__link">Тарифы</a></li>
+                <li><a href="#" class="mobile-menu__link">Для бизнеса</a></li>
+                <li><a href="#" class="mobile-menu__link">Психологам</a></li>
+                <li><a href="#" class="mobile-menu__link mobile-menu__link--active">Блог</a></li>
+                <li><a href="#" class="mobile-menu__link">Материалы</a></li>
+            </ul>
+            <button class="mobile-menu__button button">Подобрать психолога</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg width="140" height="40" viewBox="0 0 140 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="40" height="40" rx="8" fill="#2967A3"/>
+    <path d="M12 10L20 28L28 10" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M8 20L32 20" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="48" y="26" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#2967A3">YouTalk</text>
+</svg>
